@@ -207,3 +207,63 @@ http://localhost:5173
 | Module | Description |
 |---|---|
 | Overview | Displays the overall demand summary |
+| Demand Prediction | Predicts hourly bike rental demand |
+| Demand Analytics | Visualizes demand trends and patterns |
+| Fleet Planning | Estimates bike shortages and surplus |
+| Model Insights | Displays model evaluation and explanations |
+| Prediction History | Maintains previous prediction records |
+
+---
+
+## 📸 Application Screenshots
+
+### 1. Overview Dashboard
+
+![CityRide AI Overview](https://github.com/Kirti-Kadu/CityRide-AI/raw/main/screenshots/01-overview.png)
+
+### 2. Demand Prediction
+
+![Demand Prediction](https://github.com/Kirti-Kadu/CityRide-AI/raw/main/screenshots/02-Prediction.png)
+
+### 3. Demand Analytics
+
+![Demand Analytics](https://github.com/Kirti-Kadu/CityRide-AI/raw/main/screenshots/03-analytics.png)
+
+### 4. Fleet Planning
+
+![Fleet Planning](https://github.com/Kirti-Kadu/CityRide-AI/raw/main/screenshots/04-fleet-planning.png)
+
+### 5. Model Insights
+
+![Model Insights](https://github.com/Kirti-Kadu/CityRide-AI/raw/main/screenshots/05-model-insights.png)
+
+### 6. Prediction History
+
+![Prediction History](https://github.com/Kirti-Kadu/CityRide-AI/raw/main/screenshots/06-history.png)
+
+---
+
+## 🔮 Future Scope
+
+- Integration of real-time bike rental demand data.
+- Location-based demand forecasting.
+- Advanced fleet redistribution optimization.
+- Cloud deployment and scalable API services.
+- Integration with live weather information.
+
+---
+
+## 👩‍💻 Project Information
+
+- **Project Name:** CityRide AI
+- **Domain:** Machine Learning, Full-Stack Development, Smart Urban Mobility
+- **Prediction Model:** Random Forest Regression
+- **Application Type:** Full-Stack Web Application
+
+---
+
+### ⭐ CityRide AI
+
+*Making urban mobility smarter through machine learning.*
+
+If you find this project interesting, feel free to explore the repository and its features!
